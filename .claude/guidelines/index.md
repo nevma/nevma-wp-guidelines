@@ -38,7 +38,7 @@ Exact line counts. Refresh after editing a guideline:
 | File | Lines | Description |
 |------|-------|-------------|
 | `00-new-plugin-workflow.md` | 321 | Step-by-step new plugin creation guide |
-| `01-technical-setup.md` | 68 | PHP version, naming conventions, plugin registry |
+| `01-technical-setup.md` | 69 | PHP version, naming conventions, plugin registry |
 | `02-architecture.md` | 647 | Directory structure, Plugin class, composer.json |
 | `03-modern-php.md` | 205 | PHP 8.0/8.1/8.2 features, strict typing |
 | `04-security.md` | 394 | Input/output, nonces, AJAX, REST, SQL |
