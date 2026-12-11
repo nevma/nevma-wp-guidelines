@@ -67,7 +67,7 @@ if ( ! as_has_scheduled_action( 'nvm/inventory/daily_cleanup', [], 'nvm-inventor
 
 ### Retry Behaviour
 
-Action Scheduler retries a job **up to 3 times** by default. To signal a failure and allow a retry, throw an `\Exception`. To mark a job permanently done (no retry), return normally:
+Action Scheduler does **not** retry failed actions. Throwing marks the action `failed` (logged, listed under **Tools → Scheduled Actions → Failed**) and that is the end of it. Returning normally marks it complete. For retries, reschedule the action yourself with a delay and a failure cap: see `12-advanced-patterns.md` §7.
 
 ```php
 public function process_sync( int $product_id ): void {
@@ -79,7 +79,7 @@ public function process_sync( int $product_id ): void {
 	}
 
 	if ( ! $this->sync_service->push( $product ) ) {
-		// Throwing causes AS to mark the action failed and schedule a retry.
+		// Throwing marks the action failed. No automatic retry (see above).
 		throw new \RuntimeException( "Sync failed for product {$product_id}" );
 	}
 }
@@ -87,7 +87,7 @@ public function process_sync( int $product_id ): void {
 
 ### Chaining Batches via Action Scheduler
 
-For smaller catalogs where each AS job processes one page and schedules the next. For large catalogs (10k+ rows) prefer the cursor pagination approach in the **Batched Processing** section below.
+For smaller catalogs where each AS job processes one page and schedules the next. For large catalogs (10k+ rows) prefer the cursor pagination approach in the **Batched Processing** section below. For jobs that call outside APIs, use the base class with a failure circuit breaker, retries and timeout recovery in `12-advanced-patterns.md` §7.
 
 ```php
 /**

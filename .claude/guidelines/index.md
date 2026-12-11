@@ -15,7 +15,8 @@ Quick reference for which guideline to load based on your task.
 | **Activation / uninstall / migrations** | `18-lifecycle-migrations.md` |
 | **WooCommerce products/orders** | `05-woocommerce.md` |
 | **Adding caching** | `06-performance.md` |
-| **Background/async tasks** | `06-performance.md` (Action Scheduler) |
+| **Background/async tasks** | `06-performance.md` (Action Scheduler), `12-advanced-patterns.md` §7 (resilient batched jobs) |
+| **Syncing data to an external API** | `12-advanced-patterns.md` §7–8, `06-performance.md` (HTTP API) |
 | **Frontend JavaScript** | `07-javascript.md` (vanilla JS section) |
 | **Admin JavaScript** | `07-javascript.md` (jQuery section) |
 | **Block interactivity** | `15-interactivity-api.md` |
@@ -49,7 +50,7 @@ Exact line counts. Refresh after editing a guideline:
 | `09-testing.md` | 1151 | PHPUnit, Brain Monkey patterns, integration tests (wp-phpunit), coverage gates, mutation testing |
 | `10-static-analysis.md` | 153 | PHPStan level 8, strict/deprecation rules, baseline hygiene, typing WP dynamics |
 | `11-checklist.md` | 168 | Pre-generation verification with mandatory test execution |
-| `12-advanced-patterns.md` | 198 | DTOs, Value Objects, RBAC, Middleware |
+| `12-advanced-patterns.md` | 602 | DTOs, Value Objects, RBAC, Middleware, resilient batched jobs, outbound sync (change hashes, coalesced updates), requirement validators |
 | `13-automation-tooling.md` | 70 | Composer scoping (PHP-Scoper), phpcbf, Prettier |
 | `14-e2e-testing.md` | 868 | Playwright E2E, Store API tests, accessibility (axe), visual regression |
 | `15-interactivity-api.md` | 329 | WordPress Interactivity API, directives, stores |

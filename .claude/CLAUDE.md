@@ -19,7 +19,7 @@ Before starting any task, read the relevant guideline from `.claude/guidelines/`
 | PHPDoc standards | `08-documentation.md` |
 | Writing unit tests | `09-testing.md` |
 | PHPStan configuration | `10-static-analysis.md` |
-| Advanced patterns (DTOs, CLI) | `12-advanced-patterns.md` |
+| Advanced patterns (DTOs, CLI, batched jobs, outbound API sync) | `12-advanced-patterns.md` |
 | E2E testing (Playwright) | `14-e2e-testing.md` |
 | CI/CD, PHPCS, quality gates | `17-quality-gates.md` |
 | Activation, uninstall, DB migrations | `18-lifecycle-migrations.md` |

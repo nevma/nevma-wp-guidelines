@@ -87,7 +87,7 @@ rm -rf /tmp/nevma-wp-guidelines
     ├── 09-testing.md              # PHPUnit, Brain Monkey, TDD
     ├── 10-static-analysis.md      # PHPStan configuration
     ├── 11-checklist.md            # Pre-commit verification
-    ├── 12-advanced-patterns.md    # DTOs, RBAC, CLI, middleware
+    ├── 12-advanced-patterns.md    # DTOs, RBAC, CLI, middleware, batched jobs, sync
     ├── 13-automation-tooling.md   # PHP-Scoper, auto-fixers
     ├── 14-e2e-testing.md          # Playwright E2E for WooCommerce
     ├── 15-interactivity-api.md    # WordPress Interactivity API
