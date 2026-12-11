@@ -18,15 +18,7 @@ These guidelines are designed specifically for [Claude Code](https://claude.ai/c
 
 ### Modular Loading
 
-Instead of loading 2000+ lines every time, Claude loads only what's needed:
-
-| Task | Lines Loaded |
-|------|--------------|
-| Writing AJAX handler | 394 (security only) |
-| WooCommerce integration | 880 (WooCommerce only) |
-| Adding caching | 714 (performance only) |
-| New plugin setup | 321 (workflow only) |
-| Schema migration | 527 (lifecycle only) |
+Claude reads a short entry point (`.claude/CLAUDE.md`) and loads only the guideline the task needs: `04-security.md` for an AJAX handler, `05-woocommerce.md` for WooCommerce integration, and so on.
 
 ## Installation
 
@@ -142,7 +134,7 @@ Every plugin built with these guidelines enforces testing before commit:
 | Plugin Check / QIT | PCP + WooCommerce QIT | In CI / before release |
 
 ```
-Write Code → PHPCS → PHPStan → Unit Tests → Coverage Gate → E2E Tests → Security Audit → Performance Review → Commit
+Write Code → Security Audit → Performance Review → PHPCS → PHPStan → Unit Tests → Coverage Gate → E2E Tests → Commit
 ```
 
 ## Specialized Agents
